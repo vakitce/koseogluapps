@@ -98,3 +98,7 @@ img { max-width: 100%; height: auto; }
 .site-footer .wrap { display: grid; gap: 10px; }
 .site-footer nav { display: flex; gap: 4px 16px; flex-wrap: wrap; }
 .site-footer nav a { display: inline-flex; min-height: 44px; align-items: center; }
+.logo { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
+.logo img { display: block; width: 34px; height: auto; }
+.logo .logo-text { color: var(--text); }
+.logo .logo-text span { color: var(--accent); }
