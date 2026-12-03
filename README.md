@@ -16,7 +16,7 @@ Statik HTML + `assets/site.css`; derleme adımı yok.
 
 ## Platform rozetleri
 - Android: `badge live` "Google Play'de" (yalnız Play'de herkese açık uygulama) ya da `badge` "Yakında Google Play'de" (kapalı test).
-- iOS: `badge ios` "iOS — Yakında" (İngilizce sayfalarda "Coming soon to iOS"). Apple simgesi yalnız `site.css` içindeki `.badge.ios::before` kuralında.
+- iOS: `badge ios` "iOS — Yakında" (İngilizce sayfalarda "Coming soon to iOS"). Yalnız yazı; Apple logosu/simgesi kullanılmaz (Apple marka kuralları, 03.12 kararı).
 - App Store'a çıkmamış uygulamaya App Store bağlantısı konmaz; test (`APP_STORE_IZINLI`) bunu engeller.
 
 ## Test
