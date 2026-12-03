@@ -4,6 +4,7 @@
 Kullanım (depo kökünden):
     python tools/site_check.py            # yerel kontroller
     python tools/site_check.py --dis      # + dış bağlantıların HTTP durumu
+    python tools/site_check.py --canli    # main kurallarını her dalda uygula (birleştirme öncesi deneme)
 
 Kontroller:
   1. Korunması gereken adresler (eski URL'ler, CNAME, doğrulama dosyası) duruyor.
@@ -146,11 +147,12 @@ def git_dali() -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dis", action="store_true", help="dış bağlantıların HTTP durumunu da kontrol et")
+    ap.add_argument("--canli", action="store_true", help="dal adı ne olursa olsun canlı (main) kurallarını uygula")
     args = ap.parse_args()
 
     hatalar: list[str] = []
     uyarilar: list[str] = []
-    dal = git_dali()
+    dal = "main" if args.canli else git_dali()
 
     for k in KORUNAN:
         if not (ROOT / k).exists():
