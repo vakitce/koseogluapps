@@ -102,3 +102,23 @@ img { max-width: 100%; height: auto; }
 .logo img { display: block; width: 34px; height: auto; }
 .logo .logo-text { color: var(--text); }
 .logo .logo-text span { color: var(--accent); }
+
+/* Platform rozetleri: Android (Google Play) ve iOS durumu. */
+.platforms { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.platforms .badge { display: inline-flex; align-items: center; gap: 6px; }
+.platforms .note-inline { color: var(--muted); font-size: .95rem; align-self: center; }
+/* Apple simgesi yalnız bu kuralda (mask). Kaldırmak için bu bloğu silmek yeter. */
+.badge.ios::before {
+  content: ""; width: 1em; height: 1em; flex-shrink: 0; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+/* Izgara öğeleri görselin doğal genişliğine göre büyümesin (mobilde yatay taşma). */
+.page-hero > * { min-width: 0; }
+.page-hero picture { justify-self: center; max-width: 100%; }
+.page-hero picture .shot { display: block; }
+/* width:auto + width/height öznitelikleri: oran korunur, yerleşim kayması olmaz. */
+.page-hero .shot { width: auto; height: auto; max-width: 100%; }
+@media (max-width: 760px) { .page-hero .shot { max-height: 460px; } }
+a.badge { text-decoration: none; }
+a.badge:hover { text-decoration: underline; }
