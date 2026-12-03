@@ -10,7 +10,8 @@ Kontroller:
   2. Her sayfada lang, viewport ve <title>; dizine açık sayfalarda açıklama ve canonical.
   3. İç bağlantılar, görseller ve srcset dosyaları var.
   4. sitemap.xml'deki her adres var ve noindex değil.
-  5. Taslak sayfalar (data-taslak) noindex taşır, sitemap'te yoktur ve main dalında hiç bulunmaz.
+  5. Taslak sayfalar (data-taslak) noindex taşır, sitemap'te yoktur ve main dalında hiç bulunmaz;
+     taslak olmayan sayfada karar kutusu/eksik alan/taslak bandı kalmaz; taslak-notlari/ main'de olmaz.
   6. Eski çalışma adları (RotaPiko, PikoStar) yayımlanan dosyalarda geçmez.
   7. App Store bağlantısı yalnız izin listesindeki (yayımlanmış) uygulamalar için olabilir.
   8. Diğer uygulamaların hukuki metin adresleri yerinde (bağlantı silinmemiş).
@@ -155,6 +156,9 @@ def main() -> int:
         if not (ROOT / k).exists():
             hatalar.append(f"korunan dosya yok: {k}")
 
+    if dal == "main" and (ROOT / "taslak-notlari").exists():
+        hatalar.append("taslak-notlari/ klasörü main dalında (yayına alınmadan önce silinmeli)")
+
     dosyalar = yayimlanan_dosyalar()
     sayfalar = {p: Sayfa() for p in dosyalar if p.suffix == ".html"}
     dis_baglantilar: dict[str, set[str]] = {}
@@ -174,6 +178,9 @@ def main() -> int:
         if not s.title.strip():
             hatalar.append(f"{rel}: <title> boş")
         noindex = "noindex" in s.meta.get("robots", "")
+        taslak_izi = any(k in html for k in ('class="karar"', 'class="eksik"', "taslak-bant"))
+        if taslak_izi and not s.taslak:
+            hatalar.append(f"{rel}: taslak işareti (karar/eksik/taslak-bant) kalmış ama sayfa taslak değil")
         if s.taslak:
             if not noindex:
                 hatalar.append(f"{rel}: taslak sayfa noindex değil")
@@ -196,7 +203,10 @@ def main() -> int:
         for ref in s.refs:
             hedef = hedef_dosya(p, ref)
             if hedef is None:
-                if ref.startswith(("http://", "https://")):
+                if ref.startswith(SITE):  # kendi sitemiz: yerel dosyadan doğrula (taslaklar henüz yayında değil)
+                    if not url_dosya(ref.split("#")[0].split("?")[0]).exists():
+                        hatalar.append(f"{rel}: kırık site içi mutlak bağlantı {ref}")
+                elif ref.startswith(("http://", "https://")):
                     dis_baglantilar.setdefault(ref, set()).add(rel)
                 continue
             if not hedef.exists():
