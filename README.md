@@ -13,3 +13,13 @@ Statik HTML + `assets/site.css`; derleme adımı yok.
 - Logo **K2** (1 Ara 2026): `assets/marka/` — şeffaf (açık zemin), `-koyu-zemin` (koyu zemin), `-siyah` (siyah kare); favicon.ico/32/48, apple-touch-icon.
 - Kullanıcı kopyası ve renk kodları: `cODEX/Koseoglu Apps logolar/BENIOKU.txt`.
 - Uygulama sitelerinin alt bilgisinde "Bir Köseoğlu Apps uygulamasıdır" + `koyu-zemin` logo var (vakitce.com, fincanatlasi.github.io).
+
+## Platform rozetleri
+- Android: `badge live` "Google Play'de" (yalnız Play'de herkese açık uygulama) ya da `badge` "Yakında Google Play'de" (kapalı test).
+- iOS: `badge ios` "iOS — Yakında" (İngilizce sayfalarda "Coming soon to iOS"). Apple simgesi yalnız `site.css` içindeki `.badge.ios::before` kuralında.
+- App Store'a çıkmamış uygulamaya App Store bağlantısı konmaz; test (`APP_STORE_IZINLI`) bunu engeller.
+
+## Test
+`python tools/site_check.py` (dış bağlantılarla: `--dis`). Korunan eski URL'ler, iç bağlantılar, sitemap, SEO alanları,
+taslak sayfaların main'e girmemesi (`data-taslak` + noindex), eski çalışma adları ve sahte App Store bağlantıları.
+Görseller: her PNG/JPG'nin yanında `.webp` (`<picture>`); yeni görselde aynı düzen.
