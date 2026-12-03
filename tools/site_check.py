@@ -156,7 +156,7 @@ def main() -> int:
         if not (ROOT / k).exists():
             hatalar.append(f"korunan dosya yok: {k}")
 
-    if dal == "main" and (ROOT / "taslak-notlari").exists():
+    if dal == "main" and any(p.is_file() for p in (ROOT / "taslak-notlari").rglob("*")):
         hatalar.append("taslak-notlari/ klasörü main dalında (yayına alınmadan önce silinmeli)")
 
     dosyalar = yayimlanan_dosyalar()
