@@ -1,0 +1,20 @@
+/* PERONYA ön tanıtım sayfasına özel ekler. Ortak tasarım /assets/site.css'te. */
+
+.slogan { font-size: 1.3rem; font-weight: 700; color: var(--c); margin: 0 0 12px; }
+.durum-not { color: var(--muted); font-size: .95rem; margin: 12px 0 0; }
+.dil-sec { font-size: .95rem; margin: 18px 0 0; }
+
+/* Tanıtım görseli: tek blok. Nihai oyun görseli gelince yalnız peronya/gorsel/ içindeki
+   tanitim-* dosyaları (aynı oran ya da width/height güncellenerek) ve etiket metni değişir. */
+.tanitim { margin: 0; position: relative; }
+.tanitim img { display: block; width: 100%; height: auto; border-radius: var(--radius, 18px); border: 1px solid var(--line); }
+.tanitim .etiket {
+  position: absolute; top: 12px; left: 12px; font-size: .8rem; font-weight: 700;
+  background: rgba(16, 21, 28, .78); color: #fff; padding: 3px 10px; border-radius: 999px;
+}
+.tanitim figcaption { font-size: .9rem; color: var(--muted); margin-top: 8px; }
+
+.planli li::before {
+  content: attr(data-etiket); display: inline-block; margin-bottom: 6px; font-size: .75rem; font-weight: 700;
+  color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px;
+}

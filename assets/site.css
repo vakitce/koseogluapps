@@ -116,3 +116,13 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 760px) { .page-hero .shot { max-height: 460px; } }
 a.badge { text-decoration: none; }
 a.badge:hover { text-decoration: underline; }
+
+/* Ana sayfada geniş kart (yeni/geliştirme aşamasındaki uygulama; şimdilik PERONYA). */
+.card.genis { grid-column: 1 / -1; }
+.card.genis .kart-ic { display: grid; grid-template-columns: 1fr 1.1fr; gap: 24px; align-items: center; }
+.card.genis .kart-metin { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.card .slogan-kart { font-weight: 700; color: var(--c); }
+.card .kart-gorsel { margin: 0; min-width: 0; }
+.card .kart-gorsel img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.card .kart-gorsel figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+@media (max-width: 760px) { .card.genis .kart-ic { grid-template-columns: 1fr; } .card .kart-gorsel { order: -1; } }

@@ -23,3 +23,9 @@ Statik HTML + `assets/site.css`; derleme adımı yok.
 `python tools/site_check.py` (dış bağlantılarla: `--dis`). Korunan eski URL'ler, iç bağlantılar, sitemap, SEO alanları,
 taslak sayfaların main'e girmemesi (`data-taslak` + noindex), eski çalışma adları ve sahte App Store bağlantıları.
 Görseller: her PNG/JPG'nin yanında `.webp` (`<picture>`); yeni görselde aynı düzen.
+
+## PERONYA ön tanıtımı (3 Ara 2026)
+- Yayında yalnız tanıtım: `/peronya/` (TR), `/peronya/en/` (EN) ve ana sayfadaki geniş kart (`.card.genis`). Hukuki metinler henüz **yayımlanmadı**; taslakları yerel `peronya-taslak` dalında.
+- Tanıtım görseli geliştirme aşaması **konseptidir** (araç giydirme konseptinden kesit; eski çalışma adı kesitin dışında, ızgara amblemleri silindi). Sayfada "Konsept görsel" etiketi ve açıklaması var.
+- **Nihai görsel gelince:** `peronya/gorsel/tanitim-1024.webp`, `tanitim-640.webp`, `tanitim-1024.jpg` dosyalarını değiştir; oran değişirse `width`/`height` değerlerini (3 yer: iki sayfa + ana sayfa kartı) güncelle; artık konsept değilse `tanitim-gorseli:start/end` bloğundaki etiket ve açıklamayı ve kart altındaki "Konsept görsel" yazısını kaldır.
+- Destek: `vakitceapp@gmail.com` (konu `[Peronya]`). Kesin çıkış tarihi ve mağaza bağlantısı yok; mağazaya çıkınca rozet `badge live` + gerçek bağlantı olur.
