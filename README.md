@@ -4,7 +4,8 @@ Köseoğlu Apps çatı sitesi (GitHub Pages, `vakitce/koseogluapps`, alan adı G
 
 - `/` — tüm uygulamalar
 - `/vakitce/` — tanıtım; asıl site ve KVKK **vakitce.com**'da kalır (SEO + marka; Vakitçe sayfalarında Fincan Atlası geçmez)
-- `/dolu-dolu/` + `gizlilik/` + `privacy/` — vakitce.com/doludolu/'dan kopyalandı (eski adres Play'de hâlâ kayıtlı; Play güncellenince eski sayfalar yönlendirmeye çevrilecek)
+- `/yumlings/` + `gizlilik/` + `privacy/` — oyunun adı 10.12.2026'da Dolu Dolu → Yumlings oldu (paket app.doludolu aynı).
+- `/dolu-dolu/` — eski adres: ana sayfa /yumlings/'e yönlenir; `gizlilik/` + `privacy/` Play'de kayıtlı olduğu için tam içerikle (yeni adla) duruyor, Play'deki gizlilik adresi /yumlings/gizlilik/ yapılınca yönlendirmeye çevrilecek. (Daha eski vakitce.com/doludolu/ da buraya yönlenir.)
 - `/fincan-atlasi/` — tanıtım; yasal metinler ve uygulama derin bağlantıları (`.well-known`, `/f/…`) **fincanatlasi.github.io**'da kalır
 
 Statik HTML + `assets/site.css`; derleme adımı yok.
