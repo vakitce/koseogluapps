@@ -6,7 +6,7 @@ Köseoğlu Apps çatı sitesi (GitHub Pages, `vakitce/koseogluapps`, alan adı G
 - `/vakitce/` — tanıtım; asıl site ve KVKK **vakitce.com**'da kalır (SEO + marka; Vakitçe sayfalarında Fincan Atlası geçmez)
 - `/yumlings/` + `gizlilik/` + `privacy/` — oyunun adı 10.12.2026'da Dolu Dolu → Yumlings oldu (paket app.doludolu aynı).
 - `/dolu-dolu/` — eski adres: ana sayfa /yumlings/'e yönlenir; `gizlilik/` + `privacy/` Play'de kayıtlı olduğu için tam içerikle (yeni adla) duruyor, Play'deki gizlilik adresi /yumlings/gizlilik/ yapılınca yönlendirmeye çevrilecek. (Daha eski vakitce.com/doludolu/ da buraya yönlenir.)
-- `/damlix/gizlilik/` + `privacy/` — Damlix (renk sıralama oyunu, paket com.damlix.colorsort) gizlilik politikası; Play'e bu adres girilir. Tanıtım `/damlix/` + ana sayfa kartı (rozet: Yakında Google Play'de; iOS planı yok). Destek: damlixapp@gmail.com.
+- `/damlix/gizlilik/` + `privacy/` — Damlix (renk sıralama oyunu, paket com.damlix.colorsort) gizlilik politikası; Play'e bu adres girilir. Tanıtım `/damlix/` + ana sayfa kartı (slogan "Her damla yerini bulsun!"; rozetler: Yakında Google Play'de + iOS — Yakında). Destek: damlixapp@gmail.com.
 - `/fincan-atlasi/` — tanıtım; yasal metinler ve uygulama derin bağlantıları (`.well-known`, `/f/…`) **fincanatlasi.github.io**'da kalır
 
 Statik HTML + `assets/site.css`; derleme adımı yok.
