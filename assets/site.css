@@ -111,9 +111,16 @@ img { max-width: 100%; height: auto; }
 .page-hero > * { min-width: 0; }
 .page-hero picture { justify-self: center; max-width: 100%; }
 .page-hero picture .shot { display: block; }
-/* width:auto + width/height öznitelikleri: oran korunur, yerleşim kayması olmaz. */
-.page-hero .shot { width: auto; height: auto; max-width: 100%; }
-@media (max-width: 760px) { .page-hero .shot { max-height: 460px; } }
+/* Görsel inmeden kutusu belli olsun (yerleşim kayması/CLS olmasın): genişlik width özniteliğinden gelir,
+   ekrana sığmazsa max-width ile daralır, yükseklik width/height oranından hesaplanır.
+   Dikey ekran görüntülerinde (Vakitçe 506×900, Fincan Atlası 520×1125) sınır yüksekliktir: yükseklik sabit,
+   genişlik orandan. Yeni dikey görsel eklenirse aşağıdaki seçiciye kendi width değeriyle eklenmeli. */
+.page-hero .shot { height: auto; max-width: 100%; }
+.page-hero .shot:is([width="506"][height="900"], [width="520"][height="1125"]) { width: auto; height: 520px; max-height: none; }
+@media (max-width: 760px) {
+  .page-hero .shot { max-height: 460px; }
+  .page-hero .shot:is([width="506"][height="900"], [width="520"][height="1125"]) { height: 460px; }
+}
 a.badge { text-decoration: none; }
 a.badge:hover { text-decoration: underline; }
 
