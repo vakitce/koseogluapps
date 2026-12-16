@@ -16,6 +16,7 @@ Kontroller:
   6. Eski çalışma adları (RotaPiko, PikoStar) yayımlanan dosyalarda geçmez.
   7. App Store bağlantısı yalnız izin listesindeki (yayımlanmış) uygulamalar için olabilir.
   8. Diğer uygulamaların hukuki metin adresleri yerinde (bağlantı silinmemiş).
+  9. Uygulama menüsü her sayfada aynı; sitemap'teki her uygulama klasörü menüde.
 Çıkış kodu: hata varsa 1.
 """
 from __future__ import annotations
@@ -240,6 +241,20 @@ def main() -> int:
             hatalar.append(f"sitemap: dosyası olmayan adres {loc}")
         elif f in sayfalar and ("noindex" in sayfalar[f].meta.get("robots", "") or sayfalar[f].taslak):
             hatalar.append(f"sitemap: noindex/taslak sayfa listelenmiş {loc}")
+
+    # 9. Uygulama menüsü: her sayfadaki menü aynı uygulamaları aynı sırayla listeler (yeni uygulama her yere eklenir).
+    menuler = {}
+    for p in sayfalar:
+        m = re.search(r'<nav class="nav"[^>]*>(.*?)</nav>', p.read_text(encoding="utf-8"), re.S)
+        if m:
+            menuler[p.relative_to(ROOT).as_posix()] = [re.sub(r"/en/$", "/", h) for h in re.findall(r'href="([^"]+)"', m.group(1))]
+    ana_menu = menuler.get("index.html", [])
+    for rel, liste in menuler.items():
+        if liste != ana_menu:
+            hatalar.append(f"{rel}: uygulama menüsü ana sayfadakiyle aynı değil ({', '.join(liste)})")
+    for loc in re.findall(r"<loc>https://koseogluapps\.com/([^/<]+)/</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8")):
+        if ana_menu and f"/{loc}/" not in ana_menu:
+            hatalar.append(f"sitemap'teki /{loc}/ ana sayfa menüsünde yok")
 
     if args.dis:
         for url, kaynak in sorted(dis_baglantilar.items()):

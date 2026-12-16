@@ -23,6 +23,9 @@ Statik HTML + `assets/site.css`; derleme adımı yok.
 - iOS: `badge ios` "iOS — Yakında" (İngilizce sayfalarda "Coming soon to iOS"). Yalnız yazı; Apple logosu/simgesi kullanılmaz (Apple marka kuralları, 03.12 kararı).
 - App Store'a çıkmamış uygulamaya App Store bağlantısı konmaz; test (`APP_STORE_IZINLI`) bunu engeller.
 
+## Yeni uygulama ekleme (hepsi aynı düzende)
+Klasör (`/<uygulama>/` + `gizlilik/` KVKK aydınlatmalı + `privacy/`), ana sayfa kartı, **her sayfadaki menü** (aynı sıra), ana sayfa `title`/description/og, alt bilgide gizlilik bağlantısı, `sitemap.xml`. Vakitçe her listede ilk sırada kalır. Test menü ve sitemap tutarlılığını denetler.
+
 ## Test
 `python tools/site_check.py` (dış bağlantılarla: `--dis`). Korunan eski URL'ler, iç bağlantılar, sitemap, SEO alanları,
 taslak sayfaların main'e girmemesi (`data-taslak` + noindex), eski çalışma adları ve sahte App Store bağlantıları.
