@@ -61,6 +61,7 @@ SEO_MUAF = {"404.html", "googlee47fc3157b10930f.html",
 # o zamana kadar App Store bağlantısı (sahte ya da tahmini) hata sayılır.
 APP_STORE_IZINLI: set[str] = {
     "https://apps.apple.com/tr/app/id6813171332",  # Vakitçe (onay 17.12.2026)
+    "https://apps.apple.com/tr/app/id6816379260",  # Fincan Atlası (iTunes lookup TR resultCount=1, 18.12.2026)
 }
 
 ESKI_ADLAR = re.compile(r"rota\s*p[iı]ko|pikostar", re.I)
