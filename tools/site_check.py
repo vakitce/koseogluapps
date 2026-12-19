@@ -46,10 +46,10 @@ KORUNAN = [
 DIS_HUKUKI = [
     "https://vakitce.com/privacy.html",
     "https://vakitce.com/terms.html",
-    "https://fincanatlasi.github.io/gizlilik/",
-    "https://fincanatlasi.github.io/kosullar/",
-    "https://fincanatlasi.github.io/acik-riza/",
-    "https://fincanatlasi.github.io/hesap-silme/",
+    "https://fincan.koseogluapps.com/gizlilik/",
+    "https://fincan.koseogluapps.com/kosullar/",
+    "https://fincan.koseogluapps.com/acik-riza/",
+    "https://fincan.koseogluapps.com/hesap-silme/",
 ]
 
 # Açıklama/canonical zorunlu olmayan sayfalar: kopyalanmış eski hukuki metinler,
