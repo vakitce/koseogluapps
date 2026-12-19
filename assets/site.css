@@ -344,3 +344,6 @@ p, li { text-wrap: pretty; }
 .ekranlar img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line, rgba(255,255,255,.12)); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
 .ekranlar figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; text-align: center; }
 @media (max-width: 560px) { .ekranlar figure { flex-basis: calc(50% - 9px); } }
+
+/* İmza: vakitce.com altbilgisindeki ile aynı (Dancing Script 600, yalnız "A. Köseoğlu" harfleri yüklenir); uygulamalardaki gibi sağ altta. Metin gerçek metin olarak kalır (SEO). */
+.site-footer .signature { justify-self: end; margin: 0; font-family: "Dancing Script", "Brush Script MT", cursive; font-weight: 600; font-size: 1.35rem; color: rgba(232,205,150,0.7); }
