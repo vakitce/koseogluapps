@@ -348,10 +348,10 @@ p, li { text-wrap: pretty; }
 /* İmza: vakitce.com altbilgisindeki ile aynı (Dancing Script 600, yalnız "A. Köseoğlu" harfleri yüklenir); uygulamalardaki gibi sağ altta. Metin gerçek metin olarak kalır (SEO). */
 .site-footer .signature { justify-self: end; margin: 0; font-family: "Dancing Script", "Brush Script MT", cursive; font-weight: 600; font-size: 1.35rem; color: rgba(232,205,150,0.7); }
 
-/* Dış web sitesi düğmesi: site olduğu ilk bakışta anlaşılsın */
-.btn.site-link { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 12px; border: 1.5px solid rgba(232,205,150,0.75); background: rgba(232,205,150,0.10); color: var(--text); text-align: left; line-height: 1.15; }
-.btn.site-link .ic { width: 22px; height: 22px; flex: none; color: #e8cd96; }
+/* Dış web sitesi düğmesi: site olduğu ilk bakışta anlaşılsın; renk her uygulamanın kendi rengi (--c) */
+.btn.site-link { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 12px; border: 1.5px solid color-mix(in srgb, var(--c) 80%, transparent); background: color-mix(in srgb, var(--c) 12%, transparent); color: var(--text); text-align: left; line-height: 1.15; }
+.btn.site-link .ic { width: 22px; height: 22px; flex: none; color: var(--c); }
 .btn.site-link span { display: flex; flex-direction: column; font-weight: 700; }
 .btn.site-link small { font-weight: 500; font-size: .8rem; opacity: .8; }
-.btn.site-link .ok { margin-left: 4px; font-size: 1.1rem; color: #e8cd96; }
-.btn.site-link:hover, .btn.site-link:focus-visible { background: rgba(232,205,150,0.2); border-color: #e8cd96; }
+.btn.site-link .ok { margin-left: 4px; font-size: 1.1rem; color: var(--c); }
+.btn.site-link:hover, .btn.site-link:focus-visible { background: color-mix(in srgb, var(--c) 22%, transparent); border-color: var(--c); }
