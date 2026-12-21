@@ -98,8 +98,11 @@ class Sayfa(HTMLParser):
                 self.meta[key.lower()] = a.get("content", "")
         if tag == "link" and a.get("rel") == "canonical":
             self.canonical = a.get("href", "")
+        # preconnect/dns-prefetch yalnız sunucuya bağlantı ipucudur, açılan sayfa değil:
+        # kök adres (ör. fonts.gstatic.com) 404 dönse de bağlantı kırık sayılmaz.
+        ipucu = tag == "link" and set(a.get("rel", "").lower().split()) & {"preconnect", "dns-prefetch"}
         for attr in ("href", "src"):
-            if a.get(attr):
+            if a.get(attr) and not ipucu:
                 self.refs.append(a[attr])
         if a.get("srcset"):
             self.refs += [p.strip().split()[0] for p in a["srcset"].split(",") if p.strip()]
