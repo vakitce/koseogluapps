@@ -64,6 +64,8 @@ APP_STORE_IZINLI: set[str] = {
     "https://apps.apple.com/tr/app/id6816379260",  # Fincan Atlası (iTunes lookup TR resultCount=1, 18.12.2026)
     "https://apps.apple.com/tr/app/id6848349839",  # Bakış (iTunes lookup TR resultCount=1, 18.12.2026)
     "https://apps.apple.com/tr/app/id6848823618",  # Zipzix (iTunes lookup TR resultCount=1, 21.12.2026)
+    "https://apps.apple.com/tr/app/id6848377942",  # Torkix (READY_FOR_SALE 21.12.2026; lookup ile doğrulandı)
+    "https://apps.apple.com/tr/app/id6848377817",  # Damlix (READY_FOR_SALE 21.12.2026; lookup ile doğrulandı)
 }
 
 ESKI_ADLAR = re.compile(r"rota\s*p[iı]ko|pikostar", re.I)
