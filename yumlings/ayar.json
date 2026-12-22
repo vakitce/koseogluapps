@@ -1,0 +1,6 @@
+{
+  "v": 1,
+  "ads": {"on": true, "banner": true, "interstitial": true, "min_wins": 2, "max_wins": 3},
+  "world_need": {"hf": 10, "dd": 15, "kl": 25, "mk": 40, "tp": 70},
+  "notice": {"tr": "", "en": ""}
+}
