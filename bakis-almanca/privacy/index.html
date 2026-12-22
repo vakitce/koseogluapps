@@ -92,6 +92,16 @@ and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
   <li>While Premium is active the app shows no ads.</li>
 </ul>
 
+<h2>Remote updates (Shorebird)</h2>
+<p>To deliver bug fixes without waiting for a store update, the app uses the Shorebird code push service.
+When the app opens, it asks Shorebird whether a new patch is available. This request sends the app ID, app version, platform (Android or iOS),
+CPU architecture, installed patch number and a <strong>random per-install identifier</strong>. This identifier is generated randomly on first launch;
+it is not a device ID or advertising ID, it cannot be turned off, and a new one is created if you reinstall. When a patch is downloaded, installed or fails to install,
+the patch number, a timestamp and the failure type are also sent. Your device model, location, advertising ID and in-app data are not sent.</p>
+<p>According to Shorebird, the data is stored in Google Cloud in the United States and patches are delivered through Cloudflare. IP addresses in server request logs are kept
+for 30 days and patch events for 90 days; patch checks and per-release install counts have no set expiry. Shorebird states that it does not sell information.
+Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird collects</a> and the <a href="https://shorebird.dev/privacy/">Shorebird Privacy Policy</a>.</p>
+
 <h2>Purchases</h2>
 <p>Premium is available as a monthly or yearly subscription, or a one-time lifetime purchase through Google Play Billing or the Apple App Store.
 Google or Apple process the payment; we only receive confirmation that the purchase or subscription is active and store it on your
@@ -119,7 +129,7 @@ Because we don't keep personal data about you, please use Google's tools for req
       the app first opens); in other regions, including Türkiye, the controller's legitimate interest in offering the app for free
       (KVKK Art. 5(2)(f)).</li>
   <li><strong>Transfers:</strong> Ad data is transferred to Google LLC and may be processed on Google's servers abroad. Transfers abroad
-      are subject to the conditions of KVKK Art. 9. See Google's Privacy Policy for how Google processes this data.</li>
+      are subject to the conditions of KVKK Art. 9. See Google's Privacy Policy for how Google processes this data. For remote updates, the update data listed above is transferred to Shorebird and processed on servers in the United States (Google Cloud).</li>
   <li><strong>Your rights (KVKK Art. 11):</strong> to learn whether your personal data is processed; to request information if it is;
       to learn the purpose of processing and whether it is used accordingly; to know the third parties in Türkiye or abroad to whom it
       is transferred; to request correction if it is incomplete or inaccurate; to request deletion or destruction under the conditions of
