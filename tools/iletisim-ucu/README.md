@@ -8,6 +8,11 @@ Konu satırı: `[Uygulama] Konu — Ad`. Kullanıcı e-posta yazdıysa "Yanıtla
 - `appsscript.json` — betiğin ayarları (yalnız "e-posta gönder" izni ister).
 - `test.js` — karar mantığının testi: `node tools/iletisim-ucu/test.js`.
 
+## Yayındaki uç (24.12.2026)
+- Proje: "Köseoğlu Apps İletişim" (koseogluapps@gmail.com, script.google.com), dağıtım "Bize Ulaşın ucu v1".
+- Adres: `https://script.google.com/macros/s/AKfycbznAOnVlL7DIXCyQdIOKtNoWuW0RZJKQaL40scQJim5RARwDt7AklCj3rqQZl2g6MoG/exec`
+- Kodu güncellerken aynı dağıtımı yeni sürüme al (adres değişmesin).
+
 ## Neden Apps Script
 - Ücretsiz: tüketici Gmail hesabında günde 100 e-posta; sunucu, kart ya da alan adı ayarı gerekmez.
 - Şifre/anahtar yok: e-posta, hesabın sahibinin yayınlarken verdiği Google izniyle gider. Gmail
