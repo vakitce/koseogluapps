@@ -32,7 +32,7 @@ taslak sayfaların main'e girmemesi (`data-taslak` + noindex), eski çalışma a
 Görseller: her PNG/JPG'nin yanında `.webp` (`<picture>`); yeni görselde aynı düzen.
 
 ## PERONYA ön tanıtımı (3 Ara 2026)
-- Yayında yalnız tanıtım: `/peronya/` (TR), `/peronya/en/` (EN) ve ana sayfadaki geniş kart (`.card.genis`). Hukuki metinler henüz **yayımlanmadı**; taslakları yerel `peronya-taslak` dalında.
+- Yayında yalnız tanıtım: `/peronya/` (TR), `/peronya/en/` (EN) ve ana sayfadaki geniş kart (`.card.genis`). Gizlilik ve KVKK metni yayında (24 Ara 2026): `/peronya/gizlilik/`, `/peronya/privacy/`; oyun deposundaki `tools/privacy_page.py` ile oyundaki metinden üretilir, elle değiştirilmez. Kullanım koşulları henüz yayımlanmadı.
 - Logo (24 Ara 2026): P monogramı, `peronya/marka/` (sayfa başlığı, sayfanın favicon'u, dokunmatik simge, ana sayfa kartı). Kaynağı oyun deposunda `brand/logo/`; elle değiştirilmez.
 - Tanıtım görseli oyunun kendi görselidir: `peronya/gorsel/filo-*` (iki sayfa + ana sayfa kartı). Paylaşım görseli logoludur: `paylasim_tr/en_1200x630.jpg`. Eski `tanitim-*` konsept dosyaları, eski paylaşımlar kırılmasın diye yerinde durur.
 - Yeni görsel yeni dosya adıyla konur (önbellekte eskisi kalmasın).
