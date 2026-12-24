@@ -1,6 +1,10 @@
 /* PERONYA ön tanıtım sayfasına özel ekler. Ortak tasarım /assets/site.css'te. */
 
 .slogan { font-size: 1.3rem; font-weight: 700; color: var(--c); margin: 0 0 12px; }
+/* Peronya logosu (P monogramı) başlığın yanında; adres değişince önbellek de yenilenir. */
+.marka-satir { display: flex; align-items: center; gap: 18px; margin-bottom: 10px; }
+.marka-satir img { display: block; height: clamp(52px, 9vw, 72px); width: auto; }
+
 .durum-not { color: var(--muted); font-size: .95rem; margin: 12px 0 0; }
 .dil-sec { font-size: .95rem; margin: 18px 0 0; }
 
