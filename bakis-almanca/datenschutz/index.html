@@ -92,6 +92,16 @@ und die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärun
   <li>Solange Premium aktiv ist, zeigt die App keine Werbung.</li>
 </ul>
 
+<h2>Updates aus der Ferne (Shorebird)</h2>
+<p>Um Fehlerbehebungen ohne Store-Update auszuliefern, nutzt die App den Code-Push-Dienst Shorebird.
+Beim Öffnen fragt die App bei Shorebird nach, ob ein neuer Patch verfügbar ist. Dabei werden App-ID, App-Version, Plattform (Android oder iOS),
+Prozessorarchitektur, installierte Patch-Nummer und eine <strong>zufällige Kennung pro Installation</strong> gesendet. Diese Kennung wird beim ersten Start zufällig erzeugt;
+sie ist keine Geräte- oder Werbe-ID, lässt sich nicht abschalten und wird bei einer Neuinstallation neu erzeugt. Wird ein Patch heruntergeladen, installiert oder schlägt die Installation fehl,
+werden zusätzlich Patch-Nummer, Zeitpunkt und Fehlerart gesendet. Gerätemodell, Standort, Werbe-ID und Daten aus der App werden nicht gesendet.</p>
+<p>Laut Shorebird werden die Daten in Google Cloud in den USA gespeichert; Patches werden über Cloudflare ausgeliefert. IP-Adressen in Server-Anfrageprotokollen werden
+30 Tage, Patch-Ereignisse 90 Tage aufbewahrt; für Patch-Abfragen und Installationszahlen pro Version gibt es keine feste Löschfrist. Shorebird gibt an, keine Informationen zu verkaufen.
+Einzelheiten: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird collects</a> und die <a href="https://shorebird.dev/privacy/">Datenschutzerklärung von Shorebird</a>.</p>
+
 <h2>Käufe</h2>
 <p>Premium gibt es als Monats- oder Jahresabo oder als einmaligen Kauf über Google Play Billing oder den Apple App Store.
 Die Zahlung wickeln Google oder Apple ab; wir erhalten nur die Bestätigung, dass der Kauf oder das Abo aktiv ist, und speichern sie auf deinem
