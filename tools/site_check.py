@@ -63,6 +63,7 @@ APP_STORE_IZINLI: set[str] = {
     "https://apps.apple.com/tr/app/id6813171332",  # Vakitçe (onay 17.12.2026)
     "https://apps.apple.com/tr/app/id6816379260",  # Fincan Atlası (iTunes lookup TR resultCount=1, 18.12.2026)
     "https://apps.apple.com/tr/app/id6848349839",  # Bakış (iTunes lookup TR resultCount=1, 18.12.2026)
+    "https://apps.apple.com/tr/app/id6850820796",  # Bakış Almanca (iTunes lookup TR resultCount=1, 29.12.2026)
     "https://apps.apple.com/tr/app/id6848823618",  # Zipzix (iTunes lookup TR resultCount=1, 21.12.2026)
     "https://apps.apple.com/tr/app/id6848377942",  # Torkix (READY_FOR_SALE 21.12.2026; lookup ile doğrulandı)
     "https://apps.apple.com/tr/app/id6849131982",  # Yumlings (sayfa 200, Ahmet Koseoglu, 22.12.2026)
