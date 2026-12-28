@@ -1,24 +1,6 @@
-/* PERONYA ön tanıtım sayfasına özel ekler. Ortak tasarım /assets/site.css'te. */
 
-.slogan { font-size: 1.3rem; font-weight: 700; color: var(--c); margin: 0 0 12px; }
-/* Peronya logosu (P monogramı) başlığın yanında; adres değişince önbellek de yenilenir. */
-.marka-satir { display: flex; align-items: center; gap: 18px; margin-bottom: 10px; }
-.marka-satir img { display: block; height: clamp(52px, 9vw, 72px); width: auto; }
-
-.durum-not { color: var(--muted); font-size: .95rem; margin: 12px 0 0; }
-.dil-sec { font-size: .95rem; margin: 18px 0 0; }
-
-/* Tanıtım görseli: tek blok. Nihai oyun görseli gelince yalnız peronya/gorsel/ içindeki
-   tanitim-* dosyaları (aynı oran ya da width/height güncellenerek) ve etiket metni değişir. */
-.tanitim { margin: 0; position: relative; }
-.tanitim img { display: block; width: 100%; height: auto; border-radius: var(--radius, 18px); border: 1px solid var(--line); }
-.tanitim .etiket {
-  position: absolute; top: 12px; left: 12px; font-size: .8rem; font-weight: 700;
-  background: rgba(16, 21, 28, .78); color: #fff; padding: 3px 10px; border-radius: 999px;
-}
-.tanitim figcaption { font-size: .9rem; color: var(--muted); margin-top: 8px; }
-
-.planli li::before {
-  content: attr(data-etiket); display: inline-block; margin-bottom: 6px; font-size: .75rem; font-weight: 700;
-  color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px;
-}
+/* ekranlar: oyundan ekran görüntüleri, yatay kaydırmalı şerit */
+.ekran-serit { list-style: none; margin: 16px 0 0; padding: 0 0 10px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 240px); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.ekran-serit li { scroll-snap-align: start; }
+.ekran-serit img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+@media (max-width: 700px) { .ekran-serit { grid-auto-columns: 62vw; } }
