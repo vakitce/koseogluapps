@@ -364,3 +364,8 @@ p, li { text-wrap: pretty; }
 .sss { margin: 10px 0 0; }
 .sss dt { font-weight: 600; margin-top: 14px; }
 .sss dd { margin: 4px 0 0; color: var(--muted); }
+
+/* PERONYA kartı: büyük görselin altında oyundan küçük ekranlar */
+.card .kart-ekranlar { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.card .kart-ekranlar img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .12); }
+@media (max-width: 420px) { .card .kart-ekranlar { grid-template-columns: repeat(3, 1fr); } }
